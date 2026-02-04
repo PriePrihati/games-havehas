@@ -199,4 +199,20 @@ function move(id, step) {
   document.getElementById(id).style.top = (step * 16) + "px";
 }
 
-/* FIREWORK FUNCTI*
+/* FIREWORK FUNCTION */
+function fireworks() {
+  for (let i = 0; i < 15; i++) {
+    const fw = document.createElement("div");
+    fw.className = "firework";
+    fw.style.left = Math.random() * window.innerWidth + "px";
+    fw.style.top = Math.random() * window.innerHeight + "px";
+    fw.style.border = "4px solid hsl(" + Math.random()*360 + ",100%,50%)";
+    document.body.appendChild(fw);
+
+    setTimeout(() => fw.remove(), 1000);
+  }
+}
+</script>
+
+</body>
+</html>
